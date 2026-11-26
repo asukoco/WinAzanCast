@@ -1,0 +1,15 @@
+{
+  "location": { "name": "Pittsburgh, PA", "latitude": 40.452950, "longitude": -79.954109 },
+  "method": "ISNA",
+  "asr": "Standard",
+  "tune": {},
+  "activeTimes": ["Dhuhr", "Asr", "Maghrib", "Isha"],
+  "audioUrl": "https://storage.googleapis.com/azan-audio-0000001/Adhan01.mp3",
+  "volume": null,
+  "discoveryTimeout": 10,
+  "devices": [
+    { "name": "Master Mini" }
+  ],
+  "contentType": "audio/mpeg",
+  "maxPlaySeconds": 300
+}
